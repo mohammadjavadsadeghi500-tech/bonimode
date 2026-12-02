@@ -16,3 +16,14 @@ var swiper = new Swiper(".mySwiper2", {
 });
 
 // slider 2 end
+// slider last start
+var swiper = new Swiper(".mySwiper3", {
+  slidesPerView: 5,
+  spaceBetween: 10,
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+});
+
+// slider last end
