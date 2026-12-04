@@ -22,10 +22,10 @@
 
 @font-face {
   font-family: "morabba";
-  src: url("../../fonts/morabba/Morabba-Regular.woff2");
-  src: url("../../fonts/morabba/Morabba-Regular.woff");
-  src: url("../../fonts/morabba/Morabba-Regular.ttf");
-  src: url("../../fonts/morabba/Morabba-Regular.eot");
+  src: url("../../fonts/morabba/Morabba-Regular.woff2") format("woff2");
+  src: url("../../fonts/morabba/Morabba-Regular.woff") format("woff");
+  src: url("../../fonts/morabba/Morabba-Regular.ttf") format("ttf");
+  src: url("../../fonts/morabba/Morabba-Regular.eot") format("eot");
 
   font-weight: normal;
   font-style: normal;
@@ -59,10 +59,10 @@
 }
 
 /* footer componnet end */
-
+/* slider amazing start  */
 @layer components {
   .S-T {
-    @apply w-full h-[500px] rounded-3xl flex flex-col justify-between items-center py-8 px-[24px] overflow-hidden gap-5;
+    @apply w-full h-[500px] rounded-3xl flex flex-col justify-between items-center py-6 px-[24px] overflow-hidden gap-5;
 
     background-image: linear-gradient(
       to bottom,
@@ -71,6 +71,79 @@
     );
   }
 }
+/* slider amazing end  */
+/* end of sliders color start  */
+@layer components {
+  .back-purple {
+    background-image: linear-gradient(
+      to top right,
+      rgba(95, 72, 161),
+      black
+    );
+  }
+}
+/* end of sliders color end  */
+
+/* slider repeat start  */
+@layer components {
+  .S-R {
+    @apply w-full h-[580px] rounded-3xl flex flex-col justify-between items-center py-4 px-[24px] overflow-hidden gap-5;
+
+background-image: linear-gradient(
+  to bottom,
+  transparent 50%,
+  white 50%
+),
+linear-gradient(
+  to right,
+  #159B35 0%,
+ 
+  black 70%
+);
+
+  }
+}
+
+
+/* slider repeat end  */
+/* دکمه ها برای محصولات شروع  */
+
+@layer components {
+  .P-R {
+    @apply w-auto h-[40px] rounded-full bg-white text-center px-3 py-1 cursor-pointer ;
+
+  }
+}
+/* text start  */
+
+@layer components {
+  .T-P  {
+    @apply  font-yekan text-[12px] text-black;
+
+  }
+}
+/* text end  */
+/* دکمه ها برای محصولات پایان  */
+/* gift box start  */
+@layer components {
+  .gift-box  {
+    @apply  w-fit h-10 p-4 my-3 bg-zinc-800 rounded-md flex flex-row justify-center gap-2 items-center;
+
+  }
+}
+/* gift box end  */
+/* extra sale start  */
+@layer components {
+  .extra-sale  {
+    @apply w-8 h-8 rounded-full back-orange absolute right-5 top-4 z-10 cursor-pointer hover:w-[80%] transition-all  duration-700 flex flex-row justify-start  items-center  ;
+
+  }
+}
+
+
+/* extra sale end  */
+/*  */
+
 /* slider 2 cards */
 @layer components {
   .card-body {
