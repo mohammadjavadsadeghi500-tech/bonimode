@@ -27,3 +27,13 @@ var swiper = new Swiper(".mySwiper3", {
 });
 
 // slider last end
+// last slider start
+var swiper = new Swiper(".mySwiperlast", {
+  slidesPerView: 4,
+  spaceBetween: 10,
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+}); 
+// last slider end 
