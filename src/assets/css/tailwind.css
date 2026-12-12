@@ -75,11 +75,7 @@
 /* end of sliders color start  */
 @layer components {
   .back-purple {
-    background-image: linear-gradient(
-      to top right,
-      rgba(95, 72, 161),
-      black
-    );
+    background-image: linear-gradient(to top right, rgba(95, 72, 161), black);
   }
 }
 /* end of sliders color end  */
@@ -89,57 +85,47 @@
   .S-R {
     @apply w-full h-[580px] rounded-3xl flex flex-col justify-between items-center py-4 px-[24px] overflow-hidden gap-5;
 
-background-image: linear-gradient(
-  to bottom,
-  transparent 50%,
-  white 50%
-),
-linear-gradient(
-  to right,
-  #159B35 0%,
- 
-  black 70%
-);
+    background-image:
+      linear-gradient(to bottom, transparent 50%, white 50%),
+      linear-gradient(
+        to right,
+        #159b35 0%,
 
+        black 70%
+      );
   }
 }
-
 
 /* slider repeat end  */
 /* دکمه ها برای محصولات شروع  */
 
 @layer components {
   .P-R {
-    @apply w-auto h-[40px] rounded-full bg-white text-center px-3 py-1 cursor-pointer ;
-
+    @apply w-auto h-[40px] rounded-full bg-white text-center px-3 py-1 cursor-pointer;
   }
 }
 /* text start  */
 
 @layer components {
-  .T-P  {
-    @apply  font-yekan text-[12px] text-black;
-
+  .T-P {
+    @apply font-yekan text-[12px] text-black;
   }
 }
 /* text end  */
 /* دکمه ها برای محصولات پایان  */
 /* gift box start  */
 @layer components {
-  .gift-box  {
-    @apply  w-fit h-10 p-4 my-3 bg-zinc-800 rounded-md flex flex-row justify-center gap-2 items-center;
-
+  .gift-box {
+    @apply w-fit h-10 p-4 my-3 bg-zinc-800 rounded-md flex flex-row justify-center gap-2 items-center;
   }
 }
 /* gift box end  */
 /* extra sale start  */
 @layer components {
-  .extra-sale  {
-    @apply w-8 h-8 rounded-full back-orange absolute right-5 top-4 z-10 cursor-pointer hover:w-[80%] transition-all  duration-700 flex flex-row justify-start  items-center  ;
-
+  .extra-sale {
+    @apply w-8 h-8 rounded-full back-orange absolute right-5 top-4 z-10 cursor-pointer hover:w-[80%] transition-all  duration-700 flex flex-row justify-start  items-center;
   }
 }
-
 
 /* extra sale end  */
 /*  */
@@ -147,7 +133,7 @@ linear-gradient(
 /* slider 2 cards */
 @layer components {
   .card-body {
-    @apply  !h-auto font-yekan rounded-xl cursor-pointer  flex flex-col justify-start items-center overflow-hidden relative;
+    @apply !h-auto font-yekan rounded-xl cursor-pointer  flex flex-col justify-start items-center overflow-hidden relative;
   }
 }
 
@@ -164,3 +150,33 @@ linear-gradient(
     @apply !opacity-0 pointer-events-none;
   }
 }
+
+/* menu style */
+@layer components {
+  .menu-box-pro {
+    @apply w-full h-7 flex flex-row justify-start items-center gap-3;
+  }
+
+  .menu-font-box {
+    @apply font-yekan text-[14px] text-black relative;
+  }
+
+  .menu-line-under {
+    @apply w-full h-[1px] bg-green-500 absolute bottom-[-4px] right-0;
+  }
+}
+/* menu style 2*/
+@layer components {
+  .menu-box-pro2 {
+    @apply w-full h-7 flex flex-row justify-start items-center gap-3;
+  }
+
+  .menu-font-box2 {
+    @apply font-yekan text-[14px] text-black relative;
+  }
+
+  .menu-line-under2 {
+    @apply w-full h-[1px] bg-green-500 absolute bottom-[-4px] right-0 opacity-0 group-hover:opacity-100 transition-all duration-300;
+  }
+}
+
