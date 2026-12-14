@@ -1,10 +1,11 @@
 /** @type {import('tailwindcss').Config} */
-
+/** @type {import('tailwindcss').Config} */
 export default {
   content: [
     "./*.html",
-    "./**/*.html",
-    "./**/*.js",
+    "./src/**/*.{html,js}",
+    "./pages/**/*.html",
+    "./components/**/*.html",
   ],
 
   theme: {
@@ -15,5 +16,6 @@ export default {
       },
     },
   },
+
   plugins: [],
 };
