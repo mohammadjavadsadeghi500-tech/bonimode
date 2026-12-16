@@ -168,11 +168,11 @@
 /* menu style 2*/
 @layer components {
   .menu-box-pro2 {
-    @apply  w-full h-7 flex flex-row justify-start items-center gap-3 ;
+    @apply w-full h-7 flex flex-row justify-start items-center gap-3;
   }
 
   .menu-font-box2 {
-    @apply w-auto font-yekan text-[14px] text-black relative truncate min-w-0 flex-1 ;
+    @apply w-auto font-yekan text-[14px] text-black relative truncate min-w-0 flex-1;
   }
 
   .menu-line-under2 {
@@ -180,3 +180,56 @@
   }
 }
 
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/* support component start  */
+
+@layer components {
+  .support {
+    @apply  w-14 h-14 bg-green-400 rounded-full flex justify-center items-center fixed right-5 bottom-5;
+  }
+}
+
+/* support component end  */
+
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/* header component start  */
+
+
+@layer components{
+
+
+
+
+  
+}
+
+
+
+
+
+/* header component end  */
