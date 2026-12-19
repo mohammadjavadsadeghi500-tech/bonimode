@@ -195,7 +195,7 @@
 
 @layer components {
   .support {
-    @apply  w-14 h-14 bg-green-400 rounded-full flex justify-center items-center fixed right-5 bottom-5;
+    @apply w-14 h-14 bg-green-400 rounded-full flex justify-center items-center fixed right-5 bottom-5;
   }
 }
 
@@ -219,17 +219,44 @@
 /*  */
 /* header component start  */
 
+@layer components {
+  .searchbar-body {
+    @apply rounded-lg flex justify-between items-center bg-gray-100;
+  }
+}
 
-@layer components{
-
-
-
-
-  
+/* header component end  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/* body start  */
+/* products start  */
+@layer components {
+  .products-item {
+    @apply flex flex-nowrap items-center justify-around overflow-hidden p-1 ;
+  }
+}
+/* products end  */
+/* brands start  */
+@layer components {
+  .proitem4 {
+    @apply grid grid-flow-row lg:grid-rows-1 lg:grid-cols-4 sm:grid-rows-2 sm:grid-cols-2 gap-2 overflow-hidden p-1 my-5 ;
+  }
 }
 
 
+/* brands end  */
 
 
 
-/* header component end  */
+/* body end  */
