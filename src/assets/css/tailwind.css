@@ -62,7 +62,7 @@
 /* slider amazing start  */
 @layer components {
   .S-T {
-    @apply w-full h-[500px] rounded-3xl flex flex-col justify-between items-center py-6 px-[24px] overflow-hidden gap-5;
+    @apply w-full h-auto rounded-3xl flex flex-col justify-between items-center py-6 px-[24px] overflow-hidden gap-5;
 
     background-image: linear-gradient(
       to bottom,
@@ -133,7 +133,7 @@
 /* slider 2 cards */
 @layer components {
   .card-body {
-    @apply !h-auto font-yekan rounded-xl cursor-pointer  flex flex-col justify-start items-center overflow-hidden relative;
+    @apply !h-auto w-full font-yekan rounded-xl cursor-pointer  flex flex-col justify-start items-center overflow-hidden relative;
   }
 }
 
@@ -195,7 +195,7 @@
 
 @layer components {
   .support {
-    @apply w-14 h-14 bg-green-400 rounded-full flex justify-center items-center fixed right-5 bottom-5;
+    @apply w-14 h-14 bg-green-400 rounded-full flex justify-center items-center fixed right-5 bottom-5 z-40;
   }
 }
 
@@ -243,20 +243,47 @@
 /* products start  */
 @layer components {
   .products-item {
-    @apply flex flex-nowrap items-center justify-around overflow-hidden p-1 ;
+    @apply flex flex-nowrap items-center justify-around overflow-hidden p-1;
   }
 }
 /* products end  */
 /* brands start  */
 @layer components {
   .proitem4 {
-    @apply grid grid-flow-row lg:grid-rows-1 lg:grid-cols-4 sm:grid-rows-2 sm:grid-cols-2 gap-2 overflow-hidden p-1 my-5 ;
+    @apply grid grid-flow-row lg:grid-rows-1 lg:grid-cols-4 sm:grid-rows-2 sm:grid-cols-2 gap-2 overflow-hidden p-1 my-5;
   }
 }
 
-
 /* brands end  */
 
-
-
 /* body end  */
+
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+
+/* footer start  */
+
+@layer components {
+  .hrtab {
+    @apply w-[90%] h-[1px] bg-gray-200 mx-auto my-6;
+  }
+}
+
+/* background color  */
+
+@layer components {
+  .back-green {
+    @apply bg-[linear-gradient(268deg,rgb(25,177,106)_0%,rgb(43,140,81)_100%)];
+  }
+}
+
+/* background color  */
+
+/* footer  end  */

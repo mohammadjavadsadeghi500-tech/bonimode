@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24.263" height="19.239" viewBox="0 0 24.263 19.239">
+    <defs>
+        <style>
+            .cls-1{fill:none;stroke:#1ac977;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px}
+        </style>
+    </defs>
+    <g id="mail" transform="translate(1.045 .75)">
+        <path id="Path_5983" d="M4.217 4h17.74a2.224 2.224 0 0 1 2.217 2.217v13.3a2.224 2.224 0 0 1-2.217 2.217H4.217A2.224 2.224 0 0 1 2 19.522V6.217A2.224 2.224 0 0 1 4.217 4z" class="cls-1" data-name="Path 5983" transform="translate(-2 -4)"/>
+        <path id="Path_5984" d="M24.174 6l-11.087 7.761L2 6" class="cls-1" data-name="Path 5984" transform="translate(-2 -3.783)"/>
+    </g>
+</svg>
