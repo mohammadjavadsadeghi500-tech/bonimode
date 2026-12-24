@@ -64,7 +64,7 @@ var swiper = new Swiper(".mySwiperlast", {
     },
 
     440: {
-      slidesPerView: 2.5,
+      slidesPerView: 3.5,
       spaceBetween: 12,
     },
   },

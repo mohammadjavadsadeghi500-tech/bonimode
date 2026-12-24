@@ -34,6 +34,19 @@
 
 /* fonts */
 
+/* برای اسکرول ها شروع  */
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+/* برای اسکرول ها پایان  */
+
 /*  first slider */
 
 .swiper .swiper-pagination-bullet {
@@ -101,7 +114,7 @@
 
 @layer components {
   .P-R {
-    @apply w-auto h-[40px] rounded-full bg-white text-center px-3 py-1 cursor-pointer;
+    @apply w-auto  shrink-0 h-[40px] rounded-full bg-white text-center px-3 py-1 cursor-pointer;
   }
 }
 /* text start  */
